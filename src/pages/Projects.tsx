@@ -3,6 +3,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "react-router-dom";
 import { useLanguage } from "@/contexts/LanguageContext";
+import cortexiaPreview from "@/assets/projects/cortexia_preview.png";
+import credoPreview from "@/assets/projects/credo_preview.png";
 
 const Projects = () => {
   const { t } = useLanguage();
@@ -21,14 +23,14 @@ const Projects = () => {
       id: "cortexia",
       status: "Actif",
       link: "/projects/cortexia",
-      image: "/src/assets/projects/cortexia_preview.png",
+      image: cortexiaPreview,
       externalUrl: "https://cortexia.originafrika.online/"
     },
     {
       id: "credo",
       status: "Actif",
       link: "/projects/credo",
-      image: "/src/assets/projects/credo_preview.png",
+      image: credoPreview,
       externalUrl: "https://credo.originafrika.online/"
     }
   ];
@@ -99,7 +101,7 @@ const Projects = () => {
                                 <div class="bg-background rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-2">
                                   <span class="text-2xl font-bold">${t(`projects.${project.id}.title`).charAt(0)}</span>
                                 </div>
-                                <span class="text-sm text-muted-foreground">{t("projects.preview")}</span>
+                                <span class="text-sm text-muted-foreground">${t("projects.preview")}</span>
                               </div>
                             `;
                           }}
