@@ -102,7 +102,7 @@ const translations = {
     "projects.intro": "Chaque projet d'ORIGIN est conçu pour répondre à un défi spécifique de l'écosystème technologique africain. Nous combinons expertise technique et compréhension profonde des réalités locales pour créer des solutions qui font la différence.",
     "projects.active": "Projets Actifs",
     "projects.cortexia.title": "Cortexia",
-    "projects.cortexia.description": "L'IA créative qui redéfinit la manière dont les Africains imaginent et partagent le beau.",
+    "projects.cortexia.description": "Toute l'IA générative. Un seul compte. Vous ne payez que ce que vous créez.",
     "projects.credo.title": "Credo",
     "projects.credo.description": "Votre assistant financier se rapproche de vous, il vous fournit maintenant un rapport clair et concrèt sur votre crédibilité (credit score) et vous aide à réaliser vos projets.",
     "projects.upcoming": "Projets à Venir",
