@@ -103,8 +103,8 @@ const translations = {
     "projects.active": "Projets Actifs",
     "projects.cortexia.title": "Cortexia",
     "projects.cortexia.description": "L'IA créative qui redéfinit la manière dont les Africains imaginent et partagent le beau.",
-    "projects.code.title": "Code",
-    "projects.code.description": "Environnement simplifié pour développeurs africains avec outils d'IA intégrés.",
+    "projects.credo.title": "Credo",
+    "projects.credo.description": "Votre assistant financier se rapproche de vous, il vous fournit maintenant un rapport clair et concrèt sur votre crédibilité (credit score) et vous aide à réaliser vos projets.",
     "projects.upcoming": "Projets à Venir",
     "projects.cta": "Voir plus de projets",
     "projects.preview": "Aperçu du projet",
@@ -215,7 +215,7 @@ const translations = {
       <p>Notre laboratoire développe des approches spécifiquement conçues pour surmonter ces défis :</p>
       
       <ol>
-        <li><strong>Plateformes optimisées :</strong> Cortexia et Code sont conçus pour fonctionner avec des ressources limitées.</li>
+        <li><strong>Plateformes optimisées :</strong> Cortexia et Credo sont conçus pour fonctionner avec des ressources limitées.</li>
         <li><strong>Formation accessible :</strong> Nos programmes de formation sont adaptés aux réalités locales et dispensés dans plusieurs langues.</li>
         <li><strong>Données africaines :</strong> Nous construisons des jeux de données représentatifs du continent.</li>
         <li><strong>Solutions hybrides :</strong> Nos outils fonctionnent en mode déconnecté pour pallier les problèmes de connectivité.</li>
@@ -260,7 +260,7 @@ const translations = {
       
       <ul>
         <li><strong>Cortexia :</strong> Une plateforme qui rend les techniques SOTA de génération d'images accessibles à tous les créateurs.</li>
-        <li><strong>Code :</strong> Un environnement de développement qui intègre les dernières avancées en IA sans complexité.</li>
+        <li><strong>Credo :</strong> Votre assistant financier intelligent pour évaluer votre crédibilité financière et planifier vos projets.</li>
       </ul>
       
       <h2>Impact et résultats</h2>
@@ -498,8 +498,8 @@ const translations = {
     "projects.active": "Active Projects",
     "projects.cortexia.title": "Cortexia",
     "projects.cortexia.description": "The AI that redefines how Africans imagine and share beauty.",
-    "projects.code.title": "Code",
-    "projects.code.description": "Simplified environment for African developers with integrated AI tools.",
+    "projects.credo.title": "Credo",
+    "projects.credo.description": "Your financial assistant is getting closer to you, it now provides a clear and concrete report on your credibility (credit score) and helps you achieve your projects.",
     "projects.upcoming": "Upcoming Projects",
     "projects.cta": "See more projects",
     "projects.preview": "Project preview",
@@ -610,7 +610,7 @@ const translations = {
       <p>Our laboratory develops approaches specifically designed to overcome these challenges:</p>
       
       <ol>
-        <li><strong>Optimized platforms:</strong> Cortexia and Code are designed to work with limited resources.</li>
+        <li><strong>Optimized platforms:</strong> Cortexia and Credo are designed to work with limited resources.</li>
         <li><strong>Accessible training:</strong> Our training programs are adapted to local realities and delivered in multiple languages.</li>
         <li><strong>African data:</strong> We build datasets representative of the continent.</li>
         <li><strong>Hybrid solutions:</strong> Our tools work offline to overcome connectivity issues.</li>
@@ -655,7 +655,7 @@ const translations = {
       
       <ul>
         <li><strong>Cortexia:</strong> A platform that makes SOTA image generation techniques accessible to all creators.</li>
-        <li><strong>Code:</strong> A development environment that integrates the latest AI advances without complexity.</li>
+        <li><strong>Credo:</strong> Your intelligent financial assistant to assess financial credibility and plan your projects.</li>
       </ul>
       
       <h2>Impact and results</h2>

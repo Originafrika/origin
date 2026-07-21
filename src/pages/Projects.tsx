@@ -24,10 +24,10 @@ const Projects = () => {
       image: "/src/assets/projects/cortexia.png" // Add your actual image file
     },
     {
-      id: "code",
+      id: "credo",
       status: "Actif",
-      link: "/projects/code",
-      image: "/src/assets/projects/code.jpg" // Add your actual image file
+      link: "/projects/credo",
+      image: "/src/assets/projects/credo.jpg" // Add your actual image file
     }
   ];
 
@@ -36,7 +36,7 @@ const Projects = () => {
       <SEO 
         title={t("projects.title")}
         description={t("projects.description")}
-        keywords="projets IA Afrique, Cortexia, Code, innovation IA africaine, solutions IA créatives"
+        keywords="projets IA Afrique, Cortexia, Credo, innovation IA africaine, solutions IA créatives"
         ogTitle={t("projects.title")}
         ogDescription={t("projects.description")}
         ogImage="https://lovable.dev/opengraph-image-p98pqg.png"
