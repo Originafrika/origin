@@ -21,13 +21,15 @@ const Projects = () => {
       id: "cortexia",
       status: "Actif",
       link: "/projects/cortexia",
-      image: "/src/assets/projects/cortexia.png" // Add your actual image file
+      image: "/src/assets/projects/cortexia_preview.png",
+      externalUrl: "https://cortexia.originafrika.online/"
     },
     {
       id: "credo",
       status: "Actif",
       link: "/projects/credo",
-      image: "/src/assets/projects/credo.jpg" // Add your actual image file
+      image: "/src/assets/projects/credo_preview.png",
+      externalUrl: "https://credo.originafrika.online/"
     }
   ];
 
@@ -79,23 +81,30 @@ const Projects = () => {
                 <CardContent className="flex-grow">
                   <div className="bg-muted rounded-lg h-48 flex items-center justify-center mb-4 overflow-hidden">
                     {project.image ? (
-                      <img 
-                        src={project.image} 
-                        alt={`Aperçu du projet ${t(`projects.${project.id}.title`)}`}
-                        className="w-full h-full object-cover"
-                        onError={(e) => {
-                          // Fallback to initial placeholder if image fails to load
-                          e.currentTarget.style.display = 'none';
-                          e.currentTarget.parentElement!.innerHTML = `
-                            <div class="text-center">
-                              <div class="bg-background rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-2">
-                                <span class="text-2xl font-bold">${t(`projects.${project.id}.title`).charAt(0)}</span>
+                      <a
+                        href={project.externalUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full h-full block cursor-pointer transition-opacity hover:opacity-90"
+                      >
+                        <img
+                          src={project.image}
+                          alt={`Aperçu du projet ${t(`projects.${project.id}.title`)}`}
+                          className="w-full h-full object-cover"
+                          onError={(e) => {
+                            // Fallback to initial placeholder if image fails to load
+                            e.currentTarget.style.display = 'none';
+                            e.currentTarget.parentElement!.innerHTML = `
+                              <div class="text-center">
+                                <div class="bg-background rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-2">
+                                  <span class="text-2xl font-bold">${t(`projects.${project.id}.title`).charAt(0)}</span>
+                                </div>
+                                <span class="text-sm text-muted-foreground">{t("projects.preview")}</span>
                               </div>
-                              <span class="text-sm text-muted-foreground">{t("projects.preview")}</span>
-                            </div>
-                          `;
-                        }}
-                      />
+                            `;
+                          }}
+                        />
+                      </a>
                     ) : (
                       <div className="text-center">
                         <div className="bg-background rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-2">
