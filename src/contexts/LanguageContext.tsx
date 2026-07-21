@@ -497,7 +497,7 @@ const translations = {
     "projects.intro": "Each ORIGIN project is designed to address a specific challenge in the African technology ecosystem. We combine technical expertise with a deep understanding of local realities to create solutions that make a difference.",
     "projects.active": "Active Projects",
     "projects.cortexia.title": "Cortexia",
-    "projects.cortexia.description": "The AI that redefines how Africans imagine and share beauty.",
+    "projects.cortexia.description": "All generative AI. One account. You only pay for what you create.",
     "projects.credo.title": "Credo",
     "projects.credo.description": "Your financial assistant is getting closer to you, it now provides a clear and concrete report on your credibility (credit score) and helps you achieve your projects.",
     "projects.upcoming": "Upcoming Projects",
