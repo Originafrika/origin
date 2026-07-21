@@ -10,7 +10,7 @@ const routes = [
   '/about',
   '/projects',
   '/projects/cortexia',
-  '/projects/code',
+  '/projects/credo',
   '/blog',
   '/blog/pourquoi-afrique-doit-creer-ia',
   '/blog/defis-accessibilite-ia-startups-africaines',

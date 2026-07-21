@@ -2,15 +2,18 @@ import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "react-router-dom";
+import { useLanguage } from "@/contexts/LanguageContext";
 
-const Code = () => {
-  // Structured data for Code project
+const Credo = () => {
+  const { t } = useLanguage();
+
+  // Structured data for Credo project
   const projectSchema = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "CreativeWork",
-    "name": "Code",
-    "description": "Environnement simplifié pour développeurs africains avec outils d'IA intégrés.",
-    "url": "https://origin.africa/projects/code",
+    "name": "Credo",
+    "description": t("projects.credo.description"),
+    "url": "https://origin.africa/projects/credo",
     "creator": {
       "@type": "Organization",
       "name": "ORIGIN"
@@ -20,19 +23,19 @@ const Code = () => {
   return (
     <div className="min-h-screen">
       <SEO 
-        title="Code — Environnement simplifié pour développeurs africains"
-        description="Découvrez Code, l'environnement simplifié conçu par ORIGIN pour les développeurs africains avec outils d'IA intégrés."
-        keywords="Code, environnement développeurs, outils IA, développeurs africains, ORIGIN"
-        ogTitle="Code — Environnement simplifié pour développeurs africains"
-        ogDescription="Découvrez Code, l'environnement simplifié conçu par ORIGIN pour les développeurs africains avec outils d'IA intégrés."
+        title={`${t("projects.credo.title")} — ${t("projects.credo.description")}`}
+        description={t("projects.credo.description")}
+        keywords="Credo, assistant financier, credit score, crédibilité financière, ORIGIN, IA Afrique"
+        ogTitle={`${t("projects.credo.title")} — Assistant Financier`}
+        ogDescription={t("projects.credo.description")}
         ogImage="https://lovable.dev/opengraph-image-p98pqg.png"
-        ogUrl="https://origin.africa/projects/code"
+        ogUrl="https://origin.africa/projects/credo"
         ogType="website"
         twitterCard="summary_large_image"
-        twitterTitle="Code — Environnement simplifié pour développeurs africains"
-        twitterDescription="Découvrez Code, l'environnement simplifié conçu par ORIGIN pour les développeurs africains avec outils d'IA intégrés."
+        twitterTitle={`${t("projects.credo.title")} — Assistant Financier`}
+        twitterDescription={t("projects.credo.description")}
         twitterImage="https://lovable.dev/opengraph-image-p98pqg.png"
-        canonicalUrl="https://origin.africa/projects/code"
+        canonicalUrl="https://origin.africa/projects/credo"
         schema={projectSchema}
       />
 
@@ -41,14 +44,14 @@ const Code = () => {
         <nav className="mb-6">
           <ol className="flex items-center space-x-2 text-sm text-muted-foreground">
             <li>
-              <Link to="/" className="hover:text-foreground">Accueil</Link>
+              <Link to="/" className="hover:text-foreground">{t("nav.home")}</Link>
             </li>
             <li className="text-muted-foreground">/</li>
             <li>
-              <Link to="/projects" className="hover:text-foreground">Projets</Link>
+              <Link to="/projects" className="hover:text-foreground">{t("nav.projects")}</Link>
             </li>
             <li className="text-muted-foreground">/</li>
-            <li className="text-foreground">Code</li>
+            <li className="text-foreground">{t("projects.credo.title")}</li>
           </ol>
         </nav>
 
@@ -57,9 +60,9 @@ const Code = () => {
           <div className="bg-muted rounded-2xl w-32 h-32 sm:w-40 sm:h-40 flex items-center justify-center mx-auto mb-8">
             <span className="text-4xl sm:text-5xl font-bold">C</span>
           </div>
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">Code</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-6">{t("projects.credo.title")}</h1>
           <p className="text-lg sm:text-xl text-muted-foreground max-w-3xl mx-auto">
-            Environnement simplifié pour développeurs africains avec outils d'IA intégrés
+            {t("projects.credo.description")}
           </p>
         </div>
 
@@ -67,25 +70,26 @@ const Code = () => {
         <div className="bg-muted rounded-2xl p-6 sm:p-8 md:p-12 mb-16 sm:mb-20">
           <h2 className="text-2xl sm:text-3xl font-bold mb-6">Aperçu du Projet</h2>
           <p className="text-lg mb-6">
-            Code est un environnement de développement conçu pour simplifier l'intégration de l'intelligence 
-            artificielle dans les projets des développeurs africains, même avec des connaissances limitées en IA.
+            Credo est votre assistant financier de confiance, conçu pour rendre la gestion de vos finances
+            et de vos projets plus accessible et compréhensible grâce à la puissance de l'intelligence artificielle.
           </p>
           <p className="text-muted-foreground mb-6">
-            Avec une interface intuitive et des outils préconfigurés, Code permet aux développeurs de se 
-            concentrer sur la création de solutions plutôt que sur la configuration complexe des environnements.
+            Il analyse de manière transparente et sécurisée votre situation pour vous fournir un rapport clair,
+            concret et précis sur votre crédibilité (credit score). Credo vous donne les clés pour améliorer votre
+            santé financière et vous accompagne pas à pas dans la réalisation de tous vos projets.
           </p>
           <div className="flex flex-wrap gap-2">
             <span className="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
-              Simplifié
+              Assistant Financier
             </span>
             <span className="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
-              Intuitif
+              Credit Score
             </span>
             <span className="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
-              IA Intégrée
+              IA Personnalisée
             </span>
             <span className="inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-sm font-medium text-primary">
-              Multi-plateformes
+              Sécurisé
             </span>
           </div>
         </div>
@@ -96,48 +100,48 @@ const Code = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
             <Card>
               <CardHeader>
-                <CardTitle>Interface Intuitive</CardTitle>
+                <CardTitle>Rapport de Crédibilité</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Une interface utilisateur conçue pour être accessible aux développeurs de tous niveaux, 
-                  avec des assistants visuels pour les tâches courantes.
+                  Un calcul intelligent et personnalisé de votre score de crédit, accompagné d'explications
+                  claires et concrètes pour vous aider à comprendre votre position financière.
                 </CardDescription>
               </CardContent>
             </Card>
             
             <Card>
               <CardHeader>
-                <CardTitle>Intégration IA Simplifiée</CardTitle>
+                <CardTitle>Conseils Personnalisés</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Des bibliothèques et des modèles préconfigurés pour intégrer facilement des 
-                  fonctionnalités d'IA dans vos applications.
+                  Des recommandations sur mesure propulsées par l'IA pour optimiser vos finances,
+                  réduire vos dettes et maximiser vos chances d'obtenir des financements.
                 </CardDescription>
               </CardContent>
             </Card>
             
             <Card>
               <CardHeader>
-                <CardTitle>Modèles Locaux</CardTitle>
+                <CardTitle>Planificateur de Projets</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Exécution des modèles d'IA directement sur votre machine pour une confidentialité 
-                  maximale et une réduction de la dépendance à l'Internet.
+                  Définissez vos objectifs (achat de maison, création d'entreprise, études) et laissez Credo
+                  bâtir un plan d'épargne et d'action réaliste et adapté à votre budget.
                 </CardDescription>
               </CardContent>
             </Card>
             
             <Card>
               <CardHeader>
-                <CardTitle>Documentation Africaine</CardTitle>
+                <CardTitle>Sécurité Maximale</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Documentation et tutoriels rédigés en français et anglais, avec des exemples 
-                  spécifiquement adaptés aux contextes africains.
+                  Vos données financières sont chiffrées de bout en bout et traitées avec le plus haut niveau
+                  de confidentialité et de conformité aux normes bancaires.
                 </CardDescription>
               </CardContent>
             </Card>
@@ -146,14 +150,14 @@ const Code = () => {
 
         {/* CTA Section */}
         <div className="text-center bg-muted rounded-2xl p-8 sm:p-12">
-          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Commencez avec Code</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-6">Réalisez vos ambitions avec Credo</h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-            Téléchargez Code dès aujourd'hui et commencez à intégrer l'intelligence artificielle 
-            dans vos projets sans complexité.
+            Découvrez comment Credo peut transformer votre relation avec l'argent et vous propulser
+            vers la réussite financière.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg">
-              Télécharger Code
+              Essayer Credo
             </Button>
             <Button variant="outline" size="lg" asChild>
               <Link to="/projects">Voir tous les projets</Link>
@@ -165,4 +169,4 @@ const Code = () => {
   );
 };
 
-export default Code;
+export default Credo;
